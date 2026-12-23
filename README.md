@@ -40,6 +40,10 @@ What is new:
   downloadable AIS feeds, NOAA / MarineCadastre (Los Angeles / Long Beach) and
   the Danish Maritime Authority (Kattegat, Great Belt, and Oresund), over the
   same window. Download scripts are included.
+- **Testbed traces.** Benign, scrubbed traces from the maritime testbed: 33
+  NMEA 2000 (CAN) recordings of switching operations and baseline traffic, and
+  two Ethernet captures of the networked equipment. See
+  [`traces/README.md`](traces/README.md).
 - **New tables and figure.** LaTeX source for the revised result tables and the
   time-to-infection figure are in `optimized/tables/` and `optimized/figures/`.
 
@@ -93,6 +97,9 @@ breached or all time slots are exhausted.
 ├── visualize_map.py       # Render interactive vessel-trail map from checkpoint
 │
 ├── simulation_utils.py    # Core library (imported by simulate.py / visualize_map.py)
+│
+├── traces/                # Benign testbed traces (NMEA 2000 CAN recordings and
+│                          #   Ethernet captures), scrubbed; see traces/README.md
 │
 ├── optimized/             # Major-revision rerun: optimized engine, 20x statistics,
 │                          #   open-data reproducibility, revised tables and figure
