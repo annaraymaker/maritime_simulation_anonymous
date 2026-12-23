@@ -1,0 +1,49 @@
+region,port,chokepoint,time_to_infection_days_median,range_min_d,range_max_d,fraction_reached,n_samples
+East Med,Jebel_Ali,Bosporus,25.19,17.72,44.38,1.0,20
+East Med,Jebel_Ali,Gibraltar,27.97,20.37,44.65,1.0,20
+East Med,Jebel_Ali,Suez_Canal,18.51,12.81,42.21,1.0,20
+East Med,Jebel_Ali,Strait_of_Hormuz,0.16,0.0,1.76,1.0,20
+East Med,Jebel_Ali,Bab_el_Mandeb,12.67,7.83,38.09,1.0,20
+East Med,Jebel_Ali,Strait_of_Malacca,15.02,9.62,24.13,1.0,20
+East Med,Jebel_Ali,Cape_of_Good_Hope,22.85,17.42,34.08,1.0,20
+East Med,Jebel_Ali,Panama_Canal,47.9,9.64,59.64,1.0,20
+Americas,Los_Angeles,Bosporus,54.9,32.63,61.34,0.75,20
+Americas,Los_Angeles,Gibraltar,51.54,27.92,61.94,0.85,20
+Americas,Los_Angeles,Suez_Canal,53.27,26.35,61.88,0.7,20
+Americas,Los_Angeles,Strait_of_Hormuz,47.88,36.18,59.74,0.8,20
+Americas,Los_Angeles,Bab_el_Mandeb,53.35,37.33,60.8,0.75,20
+Americas,Los_Angeles,Strait_of_Malacca,40.15,27.18,60.66,0.95,20
+Americas,Los_Angeles,Cape_of_Good_Hope,50.87,41.84,60.72,0.75,20
+Americas,Los_Angeles,Panama_Canal,27.88,9.92,61.38,0.95,20
+Europe,Rotterdam,Bosporus,13.62,9.21,23.95,1.0,20
+Europe,Rotterdam,Gibraltar,4.99,2.24,14.38,1.0,20
+Europe,Rotterdam,Suez_Canal,15.85,8.85,32.35,1.0,20
+Europe,Rotterdam,Strait_of_Hormuz,31.96,20.72,58.75,1.0,20
+Europe,Rotterdam,Bab_el_Mandeb,23.81,15.28,57.62,1.0,20
+Europe,Rotterdam,Strait_of_Malacca,30.82,11.6,45.7,0.95,20
+Europe,Rotterdam,Cape_of_Good_Hope,24.45,15.34,39.1,1.0,20
+Europe,Rotterdam,Panama_Canal,27.25,19.61,35.68,1.0,20
+W. Pacific,Shanghai,Bosporus,35.38,12.6,46.19,1.0,20
+W. Pacific,Shanghai,Gibraltar,34.3,6.75,44.65,1.0,20
+W. Pacific,Shanghai,Suez_Canal,29.47,16.12,42.21,1.0,20
+W. Pacific,Shanghai,Strait_of_Hormuz,18.26,4.23,29.98,1.0,20
+W. Pacific,Shanghai,Bab_el_Mandeb,26.44,12.8,40.1,1.0,20
+W. Pacific,Shanghai,Strait_of_Malacca,6.62,4.16,12.71,1.0,20
+W. Pacific,Shanghai,Cape_of_Good_Hope,24.38,17.28,38.9,1.0,20
+W. Pacific,Shanghai,Panama_Canal,30.27,11.41,60.07,1.0,20
+SE Asia,Mundra,Bosporus,24.72,12.28,44.38,1.0,20
+SE Asia,Mundra,Gibraltar,28.45,20.37,44.65,1.0,20
+SE Asia,Mundra,Suez_Canal,19.08,12.37,42.21,1.0,20
+SE Asia,Mundra,Strait_of_Hormuz,7.31,2.23,13.71,1.0,20
+SE Asia,Mundra,Bab_el_Mandeb,16.17,6.81,38.09,1.0,20
+SE Asia,Mundra,Strait_of_Malacca,16.02,10.16,30.18,1.0,20
+SE Asia,Mundra,Cape_of_Good_Hope,22.88,19.08,37.4,1.0,20
+SE Asia,Mundra,Panama_Canal,48.59,34.62,61.38,0.95,20
+Africa,Port_of_Durban,Bosporus,35.21,17.69,50.56,1.0,20
+Africa,Port_of_Durban,Gibraltar,27.7,10.63,51.43,1.0,20
+Africa,Port_of_Durban,Suez_Canal,34.47,18.63,48.7,1.0,20
+Africa,Port_of_Durban,Strait_of_Hormuz,25.99,14.5,38.7,1.0,20
+Africa,Port_of_Durban,Bab_el_Mandeb,34.58,14.57,44.78,1.0,20
+Africa,Port_of_Durban,Strait_of_Malacca,22.39,12.62,40.15,1.0,20
+Africa,Port_of_Durban,Cape_of_Good_Hope,7.94,1.29,26.09,1.0,20
+Africa,Port_of_Durban,Panama_Canal,41.11,25.62,54.96,1.0,20

@@ -1,0 +1,241 @@
+region,port,chokepoint,rate,rate_label_pct,n_vessels,n_infected,time_to_infection_days,reached
+Africa,Port_of_Durban,Bosporus,0.01,1,3382,777,40.69,True
+Africa,Port_of_Durban,Gibraltar,0.01,1,3382,777,30.88,True
+Africa,Port_of_Durban,Suez_Canal,0.01,1,3382,777,37.4,True
+Africa,Port_of_Durban,Strait_of_Hormuz,0.01,1,3382,777,17.0,True
+Africa,Port_of_Durban,Bab_el_Mandeb,0.01,1,3382,777,37.33,True
+Africa,Port_of_Durban,Strait_of_Malacca,0.01,1,3382,777,20.18,True
+Africa,Port_of_Durban,Cape_of_Good_Hope,0.01,1,3382,777,6.08,True
+Africa,Port_of_Durban,Panama_Canal,0.01,1,3382,777,35.68,True
+Americas,Los_Angeles,Bosporus,0.01,1,3382,2293,NOT_REACHED,False
+Americas,Los_Angeles,Gibraltar,0.01,1,3382,2293,51.69,True
+Americas,Los_Angeles,Suez_Canal,0.01,1,3382,2293,NOT_REACHED,False
+Americas,Los_Angeles,Strait_of_Hormuz,0.01,1,3382,2293,NOT_REACHED,False
+Americas,Los_Angeles,Bab_el_Mandeb,0.01,1,3382,2293,NOT_REACHED,False
+Americas,Los_Angeles,Strait_of_Malacca,0.01,1,3382,2293,57.98,True
+Americas,Los_Angeles,Cape_of_Good_Hope,0.01,1,3382,2293,NOT_REACHED,False
+Americas,Los_Angeles,Panama_Canal,0.01,1,3382,2293,33.89,True
+East Med,Jebel_Ali,Bosporus,0.01,1,3382,927,21.0,True
+East Med,Jebel_Ali,Gibraltar,0.01,1,3382,927,20.37,True
+East Med,Jebel_Ali,Suez_Canal,0.01,1,3382,927,17.35,True
+East Med,Jebel_Ali,Strait_of_Hormuz,0.01,1,3382,927,0.0,True
+East Med,Jebel_Ali,Bab_el_Mandeb,0.01,1,3382,927,12.53,True
+East Med,Jebel_Ali,Strait_of_Malacca,0.01,1,3382,927,15.77,True
+East Med,Jebel_Ali,Cape_of_Good_Hope,0.01,1,3382,927,22.8,True
+East Med,Jebel_Ali,Panama_Canal,0.01,1,3382,927,47.22,True
+Europe,Rotterdam,Bosporus,0.01,1,3382,2699,23.95,True
+Europe,Rotterdam,Gibraltar,0.01,1,3382,2699,7.96,True
+Europe,Rotterdam,Suez_Canal,0.01,1,3382,2699,20.37,True
+Europe,Rotterdam,Strait_of_Hormuz,0.01,1,3382,2699,52.73,True
+Europe,Rotterdam,Bab_el_Mandeb,0.01,1,3382,2699,57.3,True
+Europe,Rotterdam,Strait_of_Malacca,0.01,1,3382,2699,30.82,True
+Europe,Rotterdam,Cape_of_Good_Hope,0.01,1,3382,2699,33.11,True
+Europe,Rotterdam,Panama_Canal,0.01,1,3382,2699,27.89,True
+SE Asia,Mundra,Bosporus,0.01,1,3382,928,21.0,True
+SE Asia,Mundra,Gibraltar,0.01,1,3382,928,20.37,True
+SE Asia,Mundra,Suez_Canal,0.01,1,3382,928,17.35,True
+SE Asia,Mundra,Strait_of_Hormuz,0.01,1,3382,928,6.25,True
+SE Asia,Mundra,Bab_el_Mandeb,0.01,1,3382,928,8.79,True
+SE Asia,Mundra,Strait_of_Malacca,0.01,1,3382,928,15.77,True
+SE Asia,Mundra,Cape_of_Good_Hope,0.01,1,3382,928,22.8,True
+SE Asia,Mundra,Panama_Canal,0.01,1,3382,928,47.22,True
+W. Pacific,Shanghai,Bosporus,0.01,1,3382,907,40.69,True
+W. Pacific,Shanghai,Gibraltar,0.01,1,3382,907,30.88,True
+W. Pacific,Shanghai,Suez_Canal,0.01,1,3382,907,37.4,True
+W. Pacific,Shanghai,Strait_of_Hormuz,0.01,1,3382,907,15.92,True
+W. Pacific,Shanghai,Bab_el_Mandeb,0.01,1,3382,907,37.33,True
+W. Pacific,Shanghai,Strait_of_Malacca,0.01,1,3382,907,5.49,True
+W. Pacific,Shanghai,Cape_of_Good_Hope,0.01,1,3382,907,24.71,True
+W. Pacific,Shanghai,Panama_Canal,0.01,1,3382,907,11.41,True
+Africa,Port_of_Durban,Bosporus,0.025,2.5,8772,1879,24.69,True
+Africa,Port_of_Durban,Gibraltar,0.025,2.5,8772,1879,20.98,True
+Africa,Port_of_Durban,Suez_Canal,0.025,2.5,8772,1879,20.79,True
+Africa,Port_of_Durban,Strait_of_Hormuz,0.025,2.5,8772,1879,14.5,True
+Africa,Port_of_Durban,Bab_el_Mandeb,0.025,2.5,8772,1879,16.06,True
+Africa,Port_of_Durban,Strait_of_Malacca,0.025,2.5,8772,1879,18.13,True
+Africa,Port_of_Durban,Cape_of_Good_Hope,0.025,2.5,8772,1879,5.37,True
+Africa,Port_of_Durban,Panama_Canal,0.025,2.5,8772,1879,26.87,True
+Americas,Los_Angeles,Bosporus,0.025,2.5,8772,2514,40.97,True
+Americas,Los_Angeles,Gibraltar,0.025,2.5,8772,2514,36.46,True
+Americas,Los_Angeles,Suez_Canal,0.025,2.5,8772,2514,42.81,True
+Americas,Los_Angeles,Strait_of_Hormuz,0.025,2.5,8772,2514,44.48,True
+Americas,Los_Angeles,Bab_el_Mandeb,0.025,2.5,8772,2514,45.61,True
+Americas,Los_Angeles,Strait_of_Malacca,0.025,2.5,8772,2514,30.18,True
+Americas,Los_Angeles,Cape_of_Good_Hope,0.025,2.5,8772,2514,47.15,True
+Americas,Los_Angeles,Panama_Canal,0.025,2.5,8772,2514,20.68,True
+East Med,Jebel_Ali,Bosporus,0.025,2.5,8772,2120,16.55,True
+East Med,Jebel_Ali,Gibraltar,0.025,2.5,8772,2120,18.5,True
+East Med,Jebel_Ali,Suez_Canal,0.025,2.5,8772,2120,13.35,True
+East Med,Jebel_Ali,Strait_of_Hormuz,0.025,2.5,8772,2120,0.0,True
+East Med,Jebel_Ali,Bab_el_Mandeb,0.025,2.5,8772,2120,8.79,True
+East Med,Jebel_Ali,Strait_of_Malacca,0.025,2.5,8772,2120,11.18,True
+East Med,Jebel_Ali,Cape_of_Good_Hope,0.025,2.5,8772,2120,21.6,True
+East Med,Jebel_Ali,Panama_Canal,0.025,2.5,8772,2120,26.87,True
+Europe,Rotterdam,Bosporus,0.025,2.5,8772,2533,5.54,True
+Europe,Rotterdam,Gibraltar,0.025,2.5,8772,2533,2.02,True
+Europe,Rotterdam,Suez_Canal,0.025,2.5,8772,2533,6.97,True
+Europe,Rotterdam,Strait_of_Hormuz,0.025,2.5,8772,2533,19.76,True
+Europe,Rotterdam,Bab_el_Mandeb,0.025,2.5,8772,2533,23.3,True
+Europe,Rotterdam,Strait_of_Malacca,0.025,2.5,8772,2533,15.95,True
+Europe,Rotterdam,Cape_of_Good_Hope,0.025,2.5,8772,2533,13.67,True
+Europe,Rotterdam,Panama_Canal,0.025,2.5,8772,2533,11.42,True
+SE Asia,Mundra,Bosporus,0.025,2.5,8772,2109,16.55,True
+SE Asia,Mundra,Gibraltar,0.025,2.5,8772,2109,18.5,True
+SE Asia,Mundra,Suez_Canal,0.025,2.5,8772,2109,13.35,True
+SE Asia,Mundra,Strait_of_Hormuz,0.025,2.5,8772,2109,5.01,True
+SE Asia,Mundra,Bab_el_Mandeb,0.025,2.5,8772,2109,8.79,True
+SE Asia,Mundra,Strait_of_Malacca,0.025,2.5,8772,2109,15.39,True
+SE Asia,Mundra,Cape_of_Good_Hope,0.025,2.5,8772,2109,21.6,True
+SE Asia,Mundra,Panama_Canal,0.025,2.5,8772,2109,26.87,True
+W. Pacific,Shanghai,Bosporus,0.025,2.5,8772,2585,9.31,True
+W. Pacific,Shanghai,Gibraltar,0.025,2.5,8772,2585,13.62,True
+W. Pacific,Shanghai,Suez_Canal,0.025,2.5,8772,2585,10.41,True
+W. Pacific,Shanghai,Strait_of_Hormuz,0.025,2.5,8772,2585,15.92,True
+W. Pacific,Shanghai,Bab_el_Mandeb,0.025,2.5,8772,2585,23.3,True
+W. Pacific,Shanghai,Strait_of_Malacca,0.025,2.5,8772,2585,4.5,True
+W. Pacific,Shanghai,Cape_of_Good_Hope,0.025,2.5,8772,2585,17.28,True
+W. Pacific,Shanghai,Panama_Canal,0.025,2.5,8772,2585,11.42,True
+Africa,Port_of_Durban,Bosporus,0.05,5,18046,4655,18.55,True
+Africa,Port_of_Durban,Gibraltar,0.05,5,18046,4655,20.43,True
+Africa,Port_of_Durban,Suez_Canal,0.05,5,18046,4655,16.83,True
+Africa,Port_of_Durban,Strait_of_Hormuz,0.05,5,18046,4655,13.28,True
+Africa,Port_of_Durban,Bab_el_Mandeb,0.05,5,18046,4655,13.07,True
+Africa,Port_of_Durban,Strait_of_Malacca,0.05,5,18046,4655,18.13,True
+Africa,Port_of_Durban,Cape_of_Good_Hope,0.05,5,18046,4655,4.63,True
+Africa,Port_of_Durban,Panama_Canal,0.05,5,18046,4655,26.87,True
+Americas,Los_Angeles,Bosporus,0.05,5,18046,5361,22.65,True
+Americas,Los_Angeles,Gibraltar,0.05,5,18046,5361,22.8,True
+Americas,Los_Angeles,Suez_Canal,0.05,5,18046,5361,23.84,True
+Americas,Los_Angeles,Strait_of_Hormuz,0.05,5,18046,5361,32.46,True
+Americas,Los_Angeles,Bab_el_Mandeb,0.05,5,18046,5361,29.39,True
+Americas,Los_Angeles,Strait_of_Malacca,0.05,5,18046,5361,23.11,True
+Americas,Los_Angeles,Cape_of_Good_Hope,0.05,5,18046,5361,36.83,True
+Americas,Los_Angeles,Panama_Canal,0.05,5,18046,5361,20.68,True
+East Med,Jebel_Ali,Bosporus,0.05,5,18046,4379,11.41,True
+East Med,Jebel_Ali,Gibraltar,0.05,5,18046,4379,14.83,True
+East Med,Jebel_Ali,Suez_Canal,0.05,5,18046,4379,9.4,True
+East Med,Jebel_Ali,Strait_of_Hormuz,0.05,5,18046,4379,0.0,True
+East Med,Jebel_Ali,Bab_el_Mandeb,0.05,5,18046,4379,6.08,True
+East Med,Jebel_Ali,Strait_of_Malacca,0.05,5,18046,4379,7.64,True
+East Med,Jebel_Ali,Cape_of_Good_Hope,0.05,5,18046,4379,17.28,True
+East Med,Jebel_Ali,Panama_Canal,0.05,5,18046,4379,17.36,True
+Europe,Rotterdam,Bosporus,0.05,5,18046,5164,2.87,True
+Europe,Rotterdam,Gibraltar,0.05,5,18046,5164,1.13,True
+Europe,Rotterdam,Suez_Canal,0.05,5,18046,5164,3.87,True
+Europe,Rotterdam,Strait_of_Hormuz,0.05,5,18046,5164,14.79,True
+Europe,Rotterdam,Bab_el_Mandeb,0.05,5,18046,5164,8.79,True
+Europe,Rotterdam,Strait_of_Malacca,0.05,5,18046,5164,9.62,True
+Europe,Rotterdam,Cape_of_Good_Hope,0.05,5,18046,5164,13.38,True
+Europe,Rotterdam,Panama_Canal,0.05,5,18046,5164,5.69,True
+SE Asia,Mundra,Bosporus,0.05,5,18046,4382,11.41,True
+SE Asia,Mundra,Gibraltar,0.05,5,18046,4382,14.83,True
+SE Asia,Mundra,Suez_Canal,0.05,5,18046,4382,9.4,True
+SE Asia,Mundra,Strait_of_Hormuz,0.05,5,18046,4382,3.75,True
+SE Asia,Mundra,Bab_el_Mandeb,0.05,5,18046,4382,6.08,True
+SE Asia,Mundra,Strait_of_Malacca,0.05,5,18046,4382,7.64,True
+SE Asia,Mundra,Cape_of_Good_Hope,0.05,5,18046,4382,17.28,True
+SE Asia,Mundra,Panama_Canal,0.05,5,18046,4382,17.36,True
+W. Pacific,Shanghai,Bosporus,0.05,5,18046,5366,3.59,True
+W. Pacific,Shanghai,Gibraltar,0.05,5,18046,5366,2.21,True
+W. Pacific,Shanghai,Suez_Canal,0.05,5,18046,5366,4.38,True
+W. Pacific,Shanghai,Strait_of_Hormuz,0.05,5,18046,5366,13.71,True
+W. Pacific,Shanghai,Bab_el_Mandeb,0.05,5,18046,5366,8.79,True
+W. Pacific,Shanghai,Strait_of_Malacca,0.05,5,18046,5366,3.67,True
+W. Pacific,Shanghai,Cape_of_Good_Hope,0.05,5,18046,5366,13.38,True
+W. Pacific,Shanghai,Panama_Canal,0.05,5,18046,5366,5.69,True
+Africa,Port_of_Durban,Bosporus,0.075,7.5,27725,6355,14.61,True
+Africa,Port_of_Durban,Gibraltar,0.075,7.5,27725,6355,12.52,True
+Africa,Port_of_Durban,Suez_Canal,0.075,7.5,27725,6355,15.8,True
+Africa,Port_of_Durban,Strait_of_Hormuz,0.075,7.5,27725,6355,13.28,True
+Africa,Port_of_Durban,Bab_el_Mandeb,0.075,7.5,27725,6355,13.07,True
+Africa,Port_of_Durban,Strait_of_Malacca,0.075,7.5,27725,6355,12.4,True
+Africa,Port_of_Durban,Cape_of_Good_Hope,0.075,7.5,27725,6355,0.61,True
+Africa,Port_of_Durban,Panama_Canal,0.075,7.5,27725,6355,16.7,True
+Americas,Los_Angeles,Bosporus,0.075,7.5,27725,7911,16.93,True
+Americas,Los_Angeles,Gibraltar,0.075,7.5,27725,7911,15.51,True
+Americas,Los_Angeles,Suez_Canal,0.075,7.5,27725,7911,18.32,True
+Americas,Los_Angeles,Strait_of_Hormuz,0.075,7.5,27725,7911,19.76,True
+Americas,Los_Angeles,Bab_el_Mandeb,0.075,7.5,27725,7911,15.8,True
+Americas,Los_Angeles,Strait_of_Malacca,0.075,7.5,27725,7911,15.62,True
+Americas,Los_Angeles,Cape_of_Good_Hope,0.075,7.5,27725,7911,15.91,True
+Americas,Los_Angeles,Panama_Canal,0.075,7.5,27725,7911,6.81,True
+East Med,Jebel_Ali,Bosporus,0.075,7.5,27725,6870,9.87,True
+East Med,Jebel_Ali,Gibraltar,0.075,7.5,27725,6870,11.21,True
+East Med,Jebel_Ali,Suez_Canal,0.075,7.5,27725,6870,8.98,True
+East Med,Jebel_Ali,Strait_of_Hormuz,0.075,7.5,27725,6870,0.0,True
+East Med,Jebel_Ali,Bab_el_Mandeb,0.075,7.5,27725,6870,6.08,True
+East Med,Jebel_Ali,Strait_of_Malacca,0.075,7.5,27725,6870,7.16,True
+East Med,Jebel_Ali,Cape_of_Good_Hope,0.075,7.5,27725,6870,15.3,True
+East Med,Jebel_Ali,Panama_Canal,0.075,7.5,27725,6870,11.42,True
+Europe,Rotterdam,Bosporus,0.075,7.5,27725,8315,2.47,True
+Europe,Rotterdam,Gibraltar,0.075,7.5,27725,8315,1.02,True
+Europe,Rotterdam,Suez_Canal,0.075,7.5,27725,8315,3.53,True
+Europe,Rotterdam,Strait_of_Hormuz,0.075,7.5,27725,8315,13.28,True
+Europe,Rotterdam,Bab_el_Mandeb,0.075,7.5,27725,8315,6.61,True
+Europe,Rotterdam,Strait_of_Malacca,0.075,7.5,27725,8315,6.42,True
+Europe,Rotterdam,Cape_of_Good_Hope,0.075,7.5,27725,8315,13.31,True
+Europe,Rotterdam,Panama_Canal,0.075,7.5,27725,8315,5.69,True
+SE Asia,Mundra,Bosporus,0.075,7.5,27725,3906,9.87,True
+SE Asia,Mundra,Gibraltar,0.075,7.5,27725,3906,11.21,True
+SE Asia,Mundra,Suez_Canal,0.075,7.5,27725,3906,8.98,True
+SE Asia,Mundra,Strait_of_Hormuz,0.075,7.5,27725,3906,3.75,True
+SE Asia,Mundra,Bab_el_Mandeb,0.075,7.5,27725,3906,6.08,True
+SE Asia,Mundra,Strait_of_Malacca,0.075,7.5,27725,3906,7.16,True
+SE Asia,Mundra,Cape_of_Good_Hope,0.075,7.5,27725,3906,10.8,True
+SE Asia,Mundra,Panama_Canal,0.075,7.5,27725,3906,11.42,True
+W. Pacific,Shanghai,Bosporus,0.075,7.5,27725,8611,3.59,True
+W. Pacific,Shanghai,Gibraltar,0.075,7.5,27725,8611,2.21,True
+W. Pacific,Shanghai,Suez_Canal,0.075,7.5,27725,8611,4.38,True
+W. Pacific,Shanghai,Strait_of_Hormuz,0.075,7.5,27725,8611,11.73,True
+W. Pacific,Shanghai,Bab_el_Mandeb,0.075,7.5,27725,8611,8.5,True
+W. Pacific,Shanghai,Strait_of_Malacca,0.075,7.5,27725,8611,3.67,True
+W. Pacific,Shanghai,Cape_of_Good_Hope,0.075,7.5,27725,8611,13.31,True
+W. Pacific,Shanghai,Panama_Canal,0.075,7.5,27725,8611,5.69,True
+Africa,Port_of_Durban,Bosporus,0.1,10,36985,7974,11.41,True
+Africa,Port_of_Durban,Gibraltar,0.1,10,36985,7974,10.11,True
+Africa,Port_of_Durban,Suez_Canal,0.1,10,36985,7974,10.62,True
+Africa,Port_of_Durban,Strait_of_Hormuz,0.1,10,36985,7974,12.81,True
+Africa,Port_of_Durban,Bab_el_Mandeb,0.1,10,36985,7974,10.98,True
+Africa,Port_of_Durban,Strait_of_Malacca,0.1,10,36985,7974,12.4,True
+Africa,Port_of_Durban,Cape_of_Good_Hope,0.1,10,36985,7974,0.61,True
+Africa,Port_of_Durban,Panama_Canal,0.1,10,36985,7974,11.42,True
+Americas,Los_Angeles,Bosporus,0.1,10,36985,10591,16.77,True
+Americas,Los_Angeles,Gibraltar,0.1,10,36985,10591,15.49,True
+Americas,Los_Angeles,Suez_Canal,0.1,10,36985,10591,16.35,True
+Americas,Los_Angeles,Strait_of_Hormuz,0.1,10,36985,10591,18.81,True
+Americas,Los_Angeles,Bab_el_Mandeb,0.1,10,36985,10591,15.8,True
+Americas,Los_Angeles,Strait_of_Malacca,0.1,10,36985,10591,15.0,True
+Americas,Los_Angeles,Cape_of_Good_Hope,0.1,10,36985,10591,15.91,True
+Americas,Los_Angeles,Panama_Canal,0.1,10,36985,10591,6.81,True
+East Med,Jebel_Ali,Bosporus,0.1,10,36985,8385,8.77,True
+East Med,Jebel_Ali,Gibraltar,0.1,10,36985,8385,9.75,True
+East Med,Jebel_Ali,Suez_Canal,0.1,10,36985,8385,8.98,True
+East Med,Jebel_Ali,Strait_of_Hormuz,0.1,10,36985,8385,0.0,True
+East Med,Jebel_Ali,Bab_el_Mandeb,0.1,10,36985,8385,4.78,True
+East Med,Jebel_Ali,Strait_of_Malacca,0.1,10,36985,8385,6.36,True
+East Med,Jebel_Ali,Cape_of_Good_Hope,0.1,10,36985,8385,10.79,True
+East Med,Jebel_Ali,Panama_Canal,0.1,10,36985,8385,11.42,True
+Europe,Rotterdam,Bosporus,0.1,10,36985,11121,1.76,True
+Europe,Rotterdam,Gibraltar,0.1,10,36985,11121,0.92,True
+Europe,Rotterdam,Suez_Canal,0.1,10,36985,11121,2.35,True
+Europe,Rotterdam,Strait_of_Hormuz,0.1,10,36985,11121,11.3,True
+Europe,Rotterdam,Bab_el_Mandeb,0.1,10,36985,11121,4.62,True
+Europe,Rotterdam,Strait_of_Malacca,0.1,10,36985,11121,5.12,True
+Europe,Rotterdam,Cape_of_Good_Hope,0.1,10,36985,11121,12.31,True
+Europe,Rotterdam,Panama_Canal,0.1,10,36985,11121,5.67,True
+SE Asia,Mundra,Bosporus,0.1,10,36985,8384,8.77,True
+SE Asia,Mundra,Gibraltar,0.1,10,36985,8384,9.75,True
+SE Asia,Mundra,Suez_Canal,0.1,10,36985,8384,8.98,True
+SE Asia,Mundra,Strait_of_Hormuz,0.1,10,36985,8384,2.79,True
+SE Asia,Mundra,Bab_el_Mandeb,0.1,10,36985,8384,5.34,True
+SE Asia,Mundra,Strait_of_Malacca,0.1,10,36985,8384,6.36,True
+SE Asia,Mundra,Cape_of_Good_Hope,0.1,10,36985,8384,10.79,True
+SE Asia,Mundra,Panama_Canal,0.1,10,36985,8384,11.42,True
+W. Pacific,Shanghai,Bosporus,0.1,10,36985,11578,3.58,True
+W. Pacific,Shanghai,Gibraltar,0.1,10,36985,11578,2.21,True
+W. Pacific,Shanghai,Suez_Canal,0.1,10,36985,11578,4.01,True
+W. Pacific,Shanghai,Strait_of_Hormuz,0.1,10,36985,11578,7.29,True
+W. Pacific,Shanghai,Bab_el_Mandeb,0.1,10,36985,11578,2.09,True
+W. Pacific,Shanghai,Strait_of_Malacca,0.1,10,36985,11578,3.61,True
+W. Pacific,Shanghai,Cape_of_Good_Hope,0.1,10,36985,11578,12.31,True
+W. Pacific,Shanghai,Panama_Canal,0.1,10,36985,11578,5.67,True

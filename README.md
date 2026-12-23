@@ -13,6 +13,45 @@ infection reaches each of eight major maritime chokepoints.
 
 ---
 
+## Major Revision Additions
+
+For the major revision we added an optimized reimplementation of the
+simulation and an expanded evaluation. All of it lives in
+[`optimized/`](optimized/); the original pipeline documented below is
+unchanged.
+
+What is new:
+
+- **Optimized engine (`optimized/engine.py`).** A streaming, array-based
+  reimplementation with the same modeling assumptions (10-minute slots, one
+  infection hop per slot, 185.2 km RF range, 200 km chokepoint breach radius,
+  same chokepoints and seeding ports). It runs a single starting-port
+  simulation in about a minute on a laptop rather than hours on a large server.
+  It computes the full degrees-of-separation path for each breach and counts a
+  chokepoint as reached when any infected vessel passes within the breach radius
+  at any time.
+- **Expanded statistics.** The simulation is repeated 20 times per starting
+  port in two separate experiments, one randomizing the first infected vessel
+  and one randomizing the sample of vulnerable vessels. We report medians,
+  interquartile ranges, and the fraction of runs reaching each chokepoint, at
+  1%, 2.5%, 5%, 7.5%, and 10% infection rates.
+- **Open-data reproducibility.** Because the primary feed is licensed and cannot
+  be redistributed, the propagation is reproduced on two independent, publicly
+  downloadable AIS feeds, NOAA / MarineCadastre (Los Angeles / Long Beach) and
+  the Danish Maritime Authority (Kattegat, Great Belt, and Oresund), over the
+  same window. Download scripts are included.
+- **New tables and figure.** LaTeX source for the revised result tables and the
+  time-to-infection figure are in `optimized/tables/` and `optimized/figures/`.
+
+See [`optimized/README.md`](optimized/README.md) for details, result-file
+descriptions, and run instructions.
+
+Data note: the licensed AIS feed and any data derived from it are not included
+in this repository. The scripts regenerate every derived dataset from the raw
+inputs; the two open feeds are public and fetched by the download scripts.
+
+---
+
 ## Overview
 
 Infection spreads ship-to-ship whenever an infected vessel comes within the
@@ -54,6 +93,10 @@ breached or all time slots are exhausted.
 ├── visualize_map.py       # Render interactive vessel-trail map from checkpoint
 │
 ├── simulation_utils.py    # Core library (imported by simulate.py / visualize_map.py)
+│
+├── optimized/             # Major-revision rerun: optimized engine, 20x statistics,
+│                          #   open-data reproducibility, revised tables and figure
+│                          #   (see optimized/README.md)
 │
 ├── checkpoints/           # Auto-created; simulation checkpoints written here
 └── results/
@@ -124,8 +167,10 @@ python -m venv venv && source venv/bin/activate   # recommended
 pip install -r requirements.txt
 ```
 
-Python 3.10+ is required.  The simulation uses Dask Distributed for
-parallelism; all workers run locally — no cluster setup is needed.
+Python 3.10+ is required.  The original simulation uses Dask Distributed for
+parallelism; all workers run locally — no cluster setup is needed. The
+optimized rerun in `optimized/` has its own lighter requirements and uses no
+cluster.
 
 ---
 
@@ -176,6 +221,9 @@ for rate in 0.01 0.025 0.05 0.075 0.10; do
         --port  Jebel_Ali
 done
 ```
+
+For the optimized rerun and the revised experiments, see
+[`optimized/README.md`](optimized/README.md).
 
 ### Visualize results
 

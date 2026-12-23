@@ -1,0 +1,86 @@
+[
+  {
+    "chokepoint": "Bosporus",
+    "table2_value_d": 31.11,
+    "ports": [
+      "Los_Angeles",
+      "Shanghai"
+    ],
+    "rerun_medians_d": {
+      "Los_Angeles": 22.89,
+      "Shanghai": 22.89
+    },
+    "reproduced": true
+  },
+  {
+    "chokepoint": "Suez_Canal",
+    "table2_value_d": 38.37,
+    "ports": [
+      "Port_of_Durban",
+      "Los_Angeles",
+      "Shanghai"
+    ],
+    "rerun_medians_d": {
+      "Port_of_Durban": 37.34,
+      "Los_Angeles": 24.86,
+      "Shanghai": 24.86
+    },
+    "reproduced": false
+  },
+  {
+    "chokepoint": "Suez_Canal",
+    "table2_value_d": 31.36,
+    "ports": [
+      "Rotterdam",
+      "Mundra"
+    ],
+    "rerun_medians_d": {
+      "Rotterdam": 18.63,
+      "Mundra": 20.36
+    },
+    "reproduced": false
+  },
+  {
+    "chokepoint": "Bab_el_Mandeb",
+    "table2_value_d": 41.32,
+    "ports": [
+      "Port_of_Durban",
+      "Los_Angeles",
+      "Shanghai"
+    ],
+    "rerun_medians_d": {
+      "Port_of_Durban": NaN,
+      "Los_Angeles": NaN,
+      "Shanghai": NaN
+    },
+    "reproduced": false
+  },
+  {
+    "chokepoint": "Strait_of_Malacca",
+    "table2_value_d": 41.64,
+    "ports": [
+      "Port_of_Durban",
+      "Los_Angeles",
+      "Mundra"
+    ],
+    "rerun_medians_d": {
+      "Port_of_Durban": 20.65,
+      "Los_Angeles": 24.67,
+      "Mundra": 15.78
+    },
+    "reproduced": false
+  },
+  {
+    "chokepoint": "Cape_of_Good_Hope",
+    "table2_value_d": 32.1,
+    "ports": [
+      "Rotterdam",
+      "Mundra"
+    ],
+    "rerun_medians_d": {
+      "Rotterdam": 32.3,
+      "Mundra": 33.63
+    },
+    "reproduced": false
+  }
+]

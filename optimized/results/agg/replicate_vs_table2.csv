@@ -1,0 +1,49 @@
+region,port,chokepoint,n_patient_zeros,n_infected,replicate_d,table2_d,gap_d
+Africa,Port_of_Durban,Bosporus,1,2987,41.91,32.46,9.45
+Africa,Port_of_Durban,Gibraltar,1,2987,30.74,26.2,4.54
+Africa,Port_of_Durban,Suez_Canal,1,2987,37.34,38.37,1.03
+Africa,Port_of_Durban,Strait_of_Hormuz,1,2987,25.75,34.3,8.55
+Africa,Port_of_Durban,Bab_el_Mandeb,1,2987,NOT_REACHED,41.32,
+Africa,Port_of_Durban,Strait_of_Malacca,1,2987,20.65,41.64,20.99
+Africa,Port_of_Durban,Cape_of_Good_Hope,1,2987,6.08,9.26,3.18
+Africa,Port_of_Durban,Panama_Canal,1,2987,51.5,51.41,0.09
+Americas,Los_Angeles,Bosporus,1,3066,22.89,31.11,8.22
+Americas,Los_Angeles,Gibraltar,1,3066,24.41,40.48,16.07
+Americas,Los_Angeles,Suez_Canal,1,3066,24.86,38.37,13.51
+Americas,Los_Angeles,Strait_of_Hormuz,1,3066,35.86,22.31,13.55
+Americas,Los_Angeles,Bab_el_Mandeb,1,3066,NOT_REACHED,41.32,
+Americas,Los_Angeles,Strait_of_Malacca,1,3066,24.67,41.64,16.97
+Americas,Los_Angeles,Cape_of_Good_Hope,1,3066,47.91,37.89,10.02
+Americas,Los_Angeles,Panama_Canal,1,3066,20.68,20.62,0.06
+East Med,Jebel_Ali,Bosporus,3,931,18.62,19.27,0.65
+East Med,Jebel_Ali,Gibraltar,3,931,24.41,22.7,1.71
+East Med,Jebel_Ali,Suez_Canal,3,931,20.36,14.63,5.73
+East Med,Jebel_Ali,Strait_of_Hormuz,3,931,0.01,0.09,0.08
+East Med,Jebel_Ali,Bab_el_Mandeb,3,931,8.98,8.5,0.48
+East Med,Jebel_Ali,Strait_of_Malacca,3,931,9.14,18.13,8.99
+East Med,Jebel_Ali,Cape_of_Good_Hope,3,931,33.63,32.69,0.94
+East Med,Jebel_Ali,Panama_Canal,3,931,48.93,50.41,1.48
+Europe,Rotterdam,Bosporus,55,3075,18.62,10.04,8.58
+Europe,Rotterdam,Gibraltar,55,3075,7.21,2.67,4.54
+Europe,Rotterdam,Suez_Canal,55,3075,18.63,31.36,12.73
+Europe,Rotterdam,Strait_of_Hormuz,55,3075,24.8,51.51,26.71
+Europe,Rotterdam,Bab_el_Mandeb,55,3075,NOT_REACHED,38.08,
+Europe,Rotterdam,Strait_of_Malacca,55,3075,37.69,46.11,8.42
+Europe,Rotterdam,Cape_of_Good_Hope,55,3075,32.3,32.1,0.2
+Europe,Rotterdam,Panama_Canal,55,3075,25.38,21.6,3.78
+SE Asia,Mundra,Bosporus,1,915,18.62,24.66,6.04
+SE Asia,Mundra,Gibraltar,1,915,24.41,32.9,8.49
+SE Asia,Mundra,Suez_Canal,1,915,20.36,31.36,11.0
+SE Asia,Mundra,Strait_of_Hormuz,1,915,6.24,10.77,4.53
+SE Asia,Mundra,Bab_el_Mandeb,1,915,8.98,17.07,8.09
+SE Asia,Mundra,Strait_of_Malacca,1,915,15.78,41.64,25.86
+SE Asia,Mundra,Cape_of_Good_Hope,1,915,33.63,32.1,1.53
+SE Asia,Mundra,Panama_Canal,1,915,48.93,42.97,5.96
+W. Pacific,Shanghai,Bosporus,41,3106,22.89,31.11,8.22
+W. Pacific,Shanghai,Gibraltar,41,3106,24.41,38.44,14.03
+W. Pacific,Shanghai,Suez_Canal,41,3106,24.86,38.37,13.51
+W. Pacific,Shanghai,Strait_of_Hormuz,41,3106,18.26,20.72,2.46
+W. Pacific,Shanghai,Bab_el_Mandeb,41,3106,NOT_REACHED,41.32,
+W. Pacific,Shanghai,Strait_of_Malacca,41,3106,7.16,5.66,1.5
+W. Pacific,Shanghai,Cape_of_Good_Hope,41,3106,39.71,24.12,15.59
+W. Pacific,Shanghai,Panama_Canal,41,3106,11.41,31.87,20.46

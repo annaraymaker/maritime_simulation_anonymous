@@ -1,0 +1,49 @@
+region,port,chokepoint,reached,closest_km,breach_radius_km,n_infected
+Africa,Port_of_Durban,Panama_Canal,True,0.2,200.0,2987
+Africa,Port_of_Durban,Cape_of_Good_Hope,True,5.8,200.0,2987
+Africa,Port_of_Durban,Gibraltar,True,0.1,200.0,2987
+Africa,Port_of_Durban,Bosporus,True,0.0,200.0,2987
+Africa,Port_of_Durban,Suez_Canal,True,0.7,200.0,2987
+Africa,Port_of_Durban,Strait_of_Hormuz,True,2.2,200.0,2987
+Africa,Port_of_Durban,Bab_el_Mandeb,False,8.3,200.0,2987
+Africa,Port_of_Durban,Strait_of_Malacca,True,1.3,200.0,2987
+Americas,Los_Angeles,Panama_Canal,True,0.1,200.0,3066
+Americas,Los_Angeles,Cape_of_Good_Hope,True,5.8,200.0,3066
+Americas,Los_Angeles,Gibraltar,True,0.1,200.0,3066
+Americas,Los_Angeles,Bosporus,True,0.0,200.0,3066
+Americas,Los_Angeles,Suez_Canal,True,0.7,200.0,3066
+Americas,Los_Angeles,Strait_of_Hormuz,True,2.2,200.0,3066
+Americas,Los_Angeles,Bab_el_Mandeb,False,8.3,200.0,3066
+Americas,Los_Angeles,Strait_of_Malacca,True,1.3,200.0,3066
+East Med,Jebel_Ali,Panama_Canal,True,0.2,200.0,931
+East Med,Jebel_Ali,Cape_of_Good_Hope,True,5.8,200.0,931
+East Med,Jebel_Ali,Gibraltar,True,0.1,200.0,931
+East Med,Jebel_Ali,Bosporus,True,0.1,200.0,931
+East Med,Jebel_Ali,Suez_Canal,True,0.7,200.0,931
+East Med,Jebel_Ali,Strait_of_Hormuz,True,2.2,200.0,931
+East Med,Jebel_Ali,Bab_el_Mandeb,True,8.3,200.0,931
+East Med,Jebel_Ali,Strait_of_Malacca,True,1.3,200.0,931
+Europe,Rotterdam,Panama_Canal,True,0.1,200.0,3075
+Europe,Rotterdam,Cape_of_Good_Hope,True,5.8,200.0,3075
+Europe,Rotterdam,Gibraltar,True,0.1,200.0,3075
+Europe,Rotterdam,Bosporus,True,0.0,200.0,3075
+Europe,Rotterdam,Suez_Canal,True,0.7,200.0,3075
+Europe,Rotterdam,Strait_of_Hormuz,True,2.2,200.0,3075
+Europe,Rotterdam,Bab_el_Mandeb,False,8.3,200.0,3075
+Europe,Rotterdam,Strait_of_Malacca,True,1.3,200.0,3075
+SE Asia,Mundra,Panama_Canal,True,0.2,200.0,915
+SE Asia,Mundra,Cape_of_Good_Hope,True,5.8,200.0,915
+SE Asia,Mundra,Gibraltar,True,0.1,200.0,915
+SE Asia,Mundra,Bosporus,True,0.1,200.0,915
+SE Asia,Mundra,Suez_Canal,True,0.7,200.0,915
+SE Asia,Mundra,Strait_of_Hormuz,True,2.2,200.0,915
+SE Asia,Mundra,Bab_el_Mandeb,True,8.3,200.0,915
+SE Asia,Mundra,Strait_of_Malacca,True,1.3,200.0,915
+W. Pacific,Shanghai,Panama_Canal,True,0.1,200.0,3106
+W. Pacific,Shanghai,Cape_of_Good_Hope,True,5.8,200.0,3106
+W. Pacific,Shanghai,Gibraltar,True,0.1,200.0,3106
+W. Pacific,Shanghai,Bosporus,True,0.0,200.0,3106
+W. Pacific,Shanghai,Suez_Canal,True,0.7,200.0,3106
+W. Pacific,Shanghai,Strait_of_Hormuz,True,2.2,200.0,3106
+W. Pacific,Shanghai,Bab_el_Mandeb,False,8.3,200.0,3106
+W. Pacific,Shanghai,Strait_of_Malacca,True,1.3,200.0,3106

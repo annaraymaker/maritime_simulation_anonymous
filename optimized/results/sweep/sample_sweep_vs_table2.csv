@@ -1,0 +1,49 @@
+region,port,chokepoint,n_reached,n_samples,min_d,median_d,max_d,table2_d,table2_in_range,table2_in_iqr
+East Med,Jebel_Ali,Bab_el_Mandeb,20,20,7.83,12.67,38.09,8.5,True,False
+East Med,Jebel_Ali,Bosporus,20,20,17.72,25.19,44.38,19.27,True,False
+East Med,Jebel_Ali,Cape_of_Good_Hope,20,20,17.42,22.85,34.08,32.69,True,False
+East Med,Jebel_Ali,Gibraltar,20,20,20.37,27.97,44.65,22.7,True,False
+East Med,Jebel_Ali,Panama_Canal,20,20,9.64,47.9,59.64,50.41,True,True
+East Med,Jebel_Ali,Strait_of_Hormuz,20,20,0.0,0.16,1.76,0.09,True,True
+East Med,Jebel_Ali,Strait_of_Malacca,20,20,9.62,15.02,24.13,18.13,True,False
+East Med,Jebel_Ali,Suez_Canal,20,20,12.81,18.51,42.21,14.63,True,False
+Americas,Los_Angeles,Bab_el_Mandeb,15,20,37.33,53.35,60.8,41.32,True,False
+Americas,Los_Angeles,Bosporus,15,20,32.63,54.9,61.34,31.11,False,False
+Americas,Los_Angeles,Cape_of_Good_Hope,15,20,41.84,50.87,60.72,37.89,False,False
+Americas,Los_Angeles,Gibraltar,17,20,27.92,51.54,61.94,40.48,True,False
+Americas,Los_Angeles,Panama_Canal,19,20,9.92,27.88,61.38,20.62,True,False
+Americas,Los_Angeles,Strait_of_Hormuz,16,20,36.18,47.88,59.74,22.31,False,False
+Americas,Los_Angeles,Strait_of_Malacca,19,20,27.18,40.15,60.66,41.64,True,True
+Americas,Los_Angeles,Suez_Canal,14,20,26.35,53.27,61.88,38.37,True,False
+SE Asia,Mundra,Bab_el_Mandeb,20,20,6.81,16.17,38.09,17.07,True,True
+SE Asia,Mundra,Bosporus,20,20,12.28,24.72,44.38,24.66,True,True
+SE Asia,Mundra,Cape_of_Good_Hope,20,20,19.08,22.88,37.4,32.1,True,False
+SE Asia,Mundra,Gibraltar,20,20,20.37,28.45,44.65,32.9,True,True
+SE Asia,Mundra,Panama_Canal,19,20,34.62,48.59,61.38,42.97,True,False
+SE Asia,Mundra,Strait_of_Hormuz,20,20,2.23,7.31,13.71,10.77,True,True
+SE Asia,Mundra,Strait_of_Malacca,20,20,10.16,16.02,30.18,41.64,False,False
+SE Asia,Mundra,Suez_Canal,20,20,12.37,19.08,42.21,31.36,True,False
+Africa,Port_of_Durban,Bab_el_Mandeb,20,20,14.57,34.58,44.78,41.32,True,False
+Africa,Port_of_Durban,Bosporus,20,20,17.69,35.21,50.56,32.46,True,True
+Africa,Port_of_Durban,Cape_of_Good_Hope,20,20,1.29,7.94,26.09,9.26,True,True
+Africa,Port_of_Durban,Gibraltar,20,20,10.63,27.7,51.43,26.2,True,True
+Africa,Port_of_Durban,Panama_Canal,20,20,25.62,41.11,54.96,51.41,True,False
+Africa,Port_of_Durban,Strait_of_Hormuz,20,20,14.5,25.99,38.7,34.3,True,False
+Africa,Port_of_Durban,Strait_of_Malacca,20,20,12.62,22.39,40.15,41.64,False,False
+Africa,Port_of_Durban,Suez_Canal,20,20,18.63,34.47,48.7,38.37,True,True
+Europe,Rotterdam,Bab_el_Mandeb,20,20,15.28,23.81,57.62,38.08,True,False
+Europe,Rotterdam,Bosporus,20,20,9.21,13.62,23.95,10.04,True,False
+Europe,Rotterdam,Cape_of_Good_Hope,20,20,15.34,24.45,39.1,32.1,True,True
+Europe,Rotterdam,Gibraltar,20,20,2.24,4.99,14.38,2.67,True,False
+Europe,Rotterdam,Panama_Canal,20,20,19.61,27.25,35.68,21.6,True,False
+Europe,Rotterdam,Strait_of_Hormuz,20,20,20.72,31.96,58.75,51.51,True,False
+Europe,Rotterdam,Strait_of_Malacca,19,20,11.6,30.82,45.7,46.11,False,False
+Europe,Rotterdam,Suez_Canal,20,20,8.85,15.85,32.35,31.36,True,False
+W. Pacific,Shanghai,Bab_el_Mandeb,20,20,12.8,26.44,40.1,41.32,False,False
+W. Pacific,Shanghai,Bosporus,20,20,12.6,35.38,46.19,31.11,True,True
+W. Pacific,Shanghai,Cape_of_Good_Hope,20,20,17.28,24.38,38.9,24.12,True,True
+W. Pacific,Shanghai,Gibraltar,20,20,6.75,34.3,44.65,38.44,True,False
+W. Pacific,Shanghai,Panama_Canal,20,20,11.41,30.27,60.07,31.87,True,True
+W. Pacific,Shanghai,Strait_of_Hormuz,20,20,4.23,18.26,29.98,20.72,True,True
+W. Pacific,Shanghai,Strait_of_Malacca,20,20,4.16,6.62,12.71,5.66,True,False
+W. Pacific,Shanghai,Suez_Canal,20,20,16.12,29.47,42.21,38.37,True,False

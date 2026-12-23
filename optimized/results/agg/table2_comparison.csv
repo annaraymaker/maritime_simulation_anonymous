@@ -1,0 +1,49 @@
+region,port,chokepoint,n_reached,rerun_median_d,rerun_min_d,rerun_max_d,table2_d,in_minmax,in_iqr,gap_to_median_d
+East Med,Jebel_Ali,Bosporus,20,18.62,18.62,18.62,19.27,False,False,0.65
+East Med,Jebel_Ali,Gibraltar,20,24.41,24.41,24.41,22.7,False,False,1.71
+East Med,Jebel_Ali,Suez_Canal,20,20.36,20.36,20.36,14.63,False,False,5.73
+East Med,Jebel_Ali,Strait_of_Hormuz,20,0.0,0.0,0.01,0.09,False,False,0.09
+East Med,Jebel_Ali,Bab_el_Mandeb,20,8.98,8.98,8.98,8.5,False,False,0.48
+East Med,Jebel_Ali,Strait_of_Malacca,20,9.14,9.14,9.14,18.13,False,False,8.99
+East Med,Jebel_Ali,Cape_of_Good_Hope,20,33.63,33.63,33.63,32.69,False,False,0.94
+East Med,Jebel_Ali,Panama_Canal,20,48.93,48.93,48.93,50.41,False,False,1.48
+Americas,Los_Angeles,Bosporus,20,22.89,22.89,22.89,31.11,False,False,8.22
+Americas,Los_Angeles,Gibraltar,20,24.41,24.41,24.41,40.48,False,False,16.07
+Americas,Los_Angeles,Suez_Canal,20,24.86,24.86,24.86,38.37,False,False,13.5
+Americas,Los_Angeles,Strait_of_Hormuz,20,35.86,35.86,35.86,22.31,False,False,13.55
+Americas,Los_Angeles,Bab_el_Mandeb,0,,,,41.32,False,False,
+Americas,Los_Angeles,Strait_of_Malacca,20,24.67,24.67,24.67,41.64,False,False,16.97
+Americas,Los_Angeles,Cape_of_Good_Hope,20,47.91,47.91,47.91,37.89,False,False,10.02
+Americas,Los_Angeles,Panama_Canal,20,20.68,20.68,20.68,20.62,False,False,0.05
+SE Asia,Mundra,Bosporus,20,18.62,18.62,18.62,24.66,False,False,6.04
+SE Asia,Mundra,Gibraltar,20,24.41,24.41,24.41,32.9,False,False,8.49
+SE Asia,Mundra,Suez_Canal,20,20.36,20.36,20.36,31.36,False,False,11.0
+SE Asia,Mundra,Strait_of_Hormuz,20,6.24,6.24,6.24,10.77,False,False,4.53
+SE Asia,Mundra,Bab_el_Mandeb,20,8.98,8.98,8.98,17.07,False,False,8.09
+SE Asia,Mundra,Strait_of_Malacca,20,15.78,15.78,15.78,41.64,False,False,25.86
+SE Asia,Mundra,Cape_of_Good_Hope,20,33.63,33.63,33.63,32.1,False,False,1.53
+SE Asia,Mundra,Panama_Canal,20,48.93,48.93,48.93,42.97,False,False,5.96
+Africa,Port_of_Durban,Bosporus,20,41.91,41.91,41.91,32.46,False,False,9.45
+Africa,Port_of_Durban,Gibraltar,20,30.74,30.74,30.74,26.2,False,False,4.54
+Africa,Port_of_Durban,Suez_Canal,20,37.34,37.34,37.34,38.37,False,False,1.03
+Africa,Port_of_Durban,Strait_of_Hormuz,20,25.75,25.75,25.75,34.3,False,False,8.55
+Africa,Port_of_Durban,Bab_el_Mandeb,0,,,,41.32,False,False,
+Africa,Port_of_Durban,Strait_of_Malacca,20,20.65,20.65,20.65,41.64,False,False,20.99
+Africa,Port_of_Durban,Cape_of_Good_Hope,20,6.08,6.08,6.08,9.26,False,False,3.18
+Africa,Port_of_Durban,Panama_Canal,20,51.5,51.5,51.5,51.41,False,False,0.09
+Europe,Rotterdam,Bosporus,20,18.62,18.62,18.62,10.04,False,False,8.58
+Europe,Rotterdam,Gibraltar,20,7.21,7.21,7.21,2.67,False,False,4.54
+Europe,Rotterdam,Suez_Canal,20,18.63,18.63,18.63,31.36,False,False,12.73
+Europe,Rotterdam,Strait_of_Hormuz,20,24.8,24.8,24.8,51.51,False,False,26.71
+Europe,Rotterdam,Bab_el_Mandeb,0,,,,38.08,False,False,
+Europe,Rotterdam,Strait_of_Malacca,20,37.69,37.69,37.69,46.11,False,False,8.42
+Europe,Rotterdam,Cape_of_Good_Hope,20,32.3,32.3,32.3,32.1,False,False,0.2
+Europe,Rotterdam,Panama_Canal,20,25.38,25.38,25.38,21.6,False,False,3.78
+W. Pacific,Shanghai,Bosporus,20,22.89,22.89,22.89,31.11,False,False,8.22
+W. Pacific,Shanghai,Gibraltar,20,24.41,24.41,24.41,38.44,False,False,14.03
+W. Pacific,Shanghai,Suez_Canal,20,24.86,24.86,24.86,38.37,False,False,13.5
+W. Pacific,Shanghai,Strait_of_Hormuz,20,18.26,18.26,18.26,20.72,False,False,2.46
+W. Pacific,Shanghai,Bab_el_Mandeb,0,,,,41.32,False,False,
+W. Pacific,Shanghai,Strait_of_Malacca,20,7.16,7.16,7.16,5.66,False,False,1.5
+W. Pacific,Shanghai,Cape_of_Good_Hope,20,39.71,39.71,39.71,24.12,False,False,15.59
+W. Pacific,Shanghai,Panama_Canal,20,11.41,11.41,11.41,31.87,False,False,20.46

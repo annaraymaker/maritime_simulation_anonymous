@@ -1,0 +1,69 @@
+{
+  "region": "Los Angeles / Long Beach",
+  "box": {
+    "lat_min": 32.5,
+    "lat_max": 34.5,
+    "lon_min": -119.5,
+    "lon_max": -117.0
+  },
+  "window": "2024-12-01..2025-01-31",
+  "note": "NOAA terrestrial AIS cannot observe ocean-crossing chokepoint reach; this is a regional same-vessel early-propagation consistency check, not a Table II replication. December and January NOAA files use different column layouts (lat/lon swapped); parsed by name.",
+  "fleet": {
+    "spire_la": 2795,
+    "noaa_la_classA": 1248,
+    "common": 1146,
+    "common_frac_of_spire": 0.41,
+    "common_frac_of_noaa": 0.918
+  },
+  "density_positions_per_vessel": {
+    "spire": 3633.7,
+    "noaa": 8368.2
+  },
+  "shared_patient_zeros": 172,
+  "infected_of_common_fleet": {
+    "spire": 1146,
+    "noaa": 1146,
+    "both": 1146,
+    "jaccard": 1.0
+  },
+  "first_hop_direct_contacts": {
+    "spire": 95,
+    "noaa": 138,
+    "both": 92,
+    "jaccard": 0.652
+  },
+  "infection_day_agreement_both": {
+    "n": 1146,
+    "mean_abs_diff_days": 2.523,
+    "median_abs_diff_days": 0.002,
+    "correlation": 0.8549
+  },
+  "cumulative_infected": {
+    "day_1": {
+      "spire": 252,
+      "noaa": 294
+    },
+    "day_2": {
+      "spire": 318,
+      "noaa": 358
+    },
+    "day_3": {
+      "spire": 359,
+      "noaa": 401
+    },
+    "day_5": {
+      "spire": 419,
+      "noaa": 463
+    },
+    "day_7": {
+      "spire": 462,
+      "noaa": 508
+    },
+    "day_14": {
+      "spire": 584,
+      "noaa": 635
+    }
+  },
+  "engine_hash": "sha256:e428a6019f366cfd",
+  "wall_s": 5504.7
+}

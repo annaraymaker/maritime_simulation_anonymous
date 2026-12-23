@@ -1,0 +1,30 @@
+# Licensed AIS feed and ANYTHING derived from it (never redistribute)
+data/
+**/data/
+*.parquet
+*.pkl
+*_selected_boats.txt
+min_slot.parquet
+ais_data*.zip
+
+# Bulk raw open-data dumps (regenerate with the download scripts)
+NOAA Data/
+DMA Data/
+noaa_raw/
+noaa_la/
+dma_box/
+
+# Held out: per-vessel identities and internal notes
+**/common_vessels.csv
+**/reruns.csv
+ACTION_LOG.md
+
+# Runtime / local
+checkpoints/
+*.log
+__pycache__/
+*.pyc
+venv/
+venv*/
+.venv/
+.DS_Store

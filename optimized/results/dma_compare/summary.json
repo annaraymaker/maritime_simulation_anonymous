@@ -1,0 +1,82 @@
+{
+  "region": "Danish waters (Kattegat / Great Belt / Oresund)",
+  "box": {
+    "lat_min": 55.0,
+    "lat_max": 57.0,
+    "lon_min": 10.0,
+    "lon_max": 12.8
+  },
+  "box_size_km_approx": {
+    "north_south": 222,
+    "east_west": 174
+  },
+  "seed_point": {
+    "name": "Port of Copenhagen",
+    "lat": 55.7,
+    "lon": 12.6,
+    "note": "deviation: engine has no Danish seeding port; Copenhagen used as the in-box reference point"
+  },
+  "window": "2024-12-01..2025-01-31",
+  "dma_days_present": 62,
+  "dma_days_missing": [],
+  "note": "No chokepoint we study is in this area: regional same-vessel early-propagation consistency check, not a chokepoint replication. Box (~222 km) is comparable to the 185.2 km range, so infected-set agreement is partly geometric; timing and first-hop agreement are the informative results. DMA parsed by column name (timestamp DD/MM/YYYY).",
+  "fleet": {
+    "spire_box": 3919,
+    "dma_box_classA": 3444,
+    "common": 3217,
+    "common_frac_of_spire": 0.821,
+    "common_frac_of_dma": 0.934
+  },
+  "density_positions_per_vessel_raw": {
+    "spire": 2879.7,
+    "dma": 78061.5
+  },
+  "thinned_to": "one position per vessel per 10-min slot (both feeds; deviation 3)",
+  "shared_patient_zeros": 290,
+  "infected_of_common_fleet": {
+    "spire": 3217,
+    "dma": 3217,
+    "both": 3217,
+    "jaccard": 1.0
+  },
+  "first_hop_direct_contacts": {
+    "spire": 1272,
+    "dma": 1111,
+    "both": 859,
+    "jaccard": 0.564
+  },
+  "infection_day_agreement_both": {
+    "n": 3217,
+    "mean_abs_diff_days": 1.505,
+    "median_abs_diff_days": 0.001,
+    "correlation": 0.9117
+  },
+  "cumulative_infected": {
+    "day_1": {
+      "spire": 449,
+      "dma": 506
+    },
+    "day_2": {
+      "spire": 579,
+      "dma": 641
+    },
+    "day_3": {
+      "spire": 688,
+      "dma": 753
+    },
+    "day_5": {
+      "spire": 883,
+      "dma": 950
+    },
+    "day_7": {
+      "spire": 1061,
+      "dma": 1134
+    },
+    "day_14": {
+      "spire": 1474,
+      "dma": 1559
+    }
+  },
+  "engine_hash": "sha256:e428a6019f366cfd",
+  "wall_s": 563.8
+}
